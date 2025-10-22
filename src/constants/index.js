@@ -256,8 +256,8 @@ const projects = [
       },
     ],
     image: HuntTheAce,
-    source_code_link: "https://github.com/DmitriStark/Hunt_the_ace_game",
-    page_link: "https://dmitristark.github.io/Hunt_the_ace_game/",
+    source_code_link: "https://github.com/Dmitri-Stark/Hunt_the_ace",
+    page_link: "https://dmitri-stark.github.io/Hunt_the_ace/",
   },
   {
     name: "Jumping Game",
@@ -278,8 +278,8 @@ const projects = [
       },
     ],
     image: DogGame,
-    source_code_link: "https://github.com/DmitriStark/game_003",
-    page_link: "https://dmitristark.github.io/game_003/",
+    source_code_link: "https://github.com/Dmitri-Stark/Jmping_Game",
+    page_link: "https://dmitri-stark.github.io/Jmping_Game/",
   },
   {
     name: "Fighting Game",
@@ -300,7 +300,7 @@ const projects = [
       },
     ],
     image: FightingGame,
-    source_code_link: "https://github.com/DmitriStark/Figthing_Game",
+    source_code_link: "https://github.com/Dmitri-Stark/Fighting-game",
     page_link: "https://dmitri-stark.github.io/Fighting-game/",
   },
   {
