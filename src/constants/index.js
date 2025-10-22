@@ -234,7 +234,7 @@ const projects = [
       },
     ],
     image: eraGym,
-    source_code_link: "https://github.com/DmitriStark/Gym-React",
+    source_code_link: "https://github.com/Dmitri-Stark/era-gym",
     page_link: "https://era-gym.vercel.app/",
   },
   {
