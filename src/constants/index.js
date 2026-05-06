@@ -127,59 +127,51 @@ const experiences = [
     iconBg: "#383E56",
     date: "Jan 2018 - Jan 2020",
     points: [
-      "I developed and maintained automated test cases for a medical company utilizing high-tech autoclave systems. Working with Java and C#",
-      "I implemented Selenium for test automation, ensuring efficient and reliable testing of critical processes. My work involved creating and optimizing automation scripts from scratch",
-      "streamlining workflows, and enhancing the overall testing process. This initiative significantly improved accuracy and reduced manual testing time",
-      "contributing to the smooth operation of the company's advanced technology systems.",
+      "Developed and maintained automated test cases for a medical company utilizing high-tech autoclave systems using Java and C#.",
+      "Implemented Selenium for end-to-end test automation, creating and optimizing scripts from scratch for critical medical processes.",
+      "Streamlined testing workflows and significantly reduced manual testing time, improving accuracy across advanced technology systems.",
     ],
   },
+
   {
-    title: "Web Developer and BackEnd",
-    company_name: "Flow Interactive",
+    title: "QA Automation Engineer & Data Analyst",
+    company_name: "Egged",
     icon: shopify,
     iconBg: "#383E56",
-    date: "Jan 2020 - Jan 2022",
+    date: "2022 - 2024",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-      "Also specialize in backend development, with a focus on building and maintaining robust REST APIs. Leveraging modern frameworks and best practices",
-      "I create scalable , secure, and high-performance APIs that ensure smooth communication between systems and enhance overall application efficiency.",
-    ],
-  },
-  {
-    title: "React.js Developer and BackEnd",
-    company_name: "Circles",
-    icon: starbucks,
-    iconBg: "#383E56",
-    date: "March 2022 - 2024",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-      "Experienced in backend development with SQL, MySQL, PostgreSQL, and cloud systems like AWS.",
-      "Proficient in solving complex challenges efficiently and effectively.",
+      "Designed and maintained automated test suites for transportation management systems, reducing regression testing time significantly.",
+      "Analyzed operational data to identify trends and inefficiencies; built reports and dashboards supporting management decisions.",
+      "Collaborated cross-functionally to define test strategies, document bugs, and drive quality improvements across multiple systems.",
     ],
   },
   {
     title: "Full Stack Developer",
-    company_name: "Living Pixels/Ad Media Tech",
-    icon: starbucks, // Assuming you have this icon defined elsewhere
-    iconBg: "#383E56", // Using the same background color as previous entry
-    date: "2024 - Present",
+    company_name: "Circlez.ai",
+    icon: starbucks,
+    iconBg: "#383E56",
+    date: "Jun 2023 - Dec 2024",
     points: [
-      "Developing and maintaining web applications using Vue.js, React, TypeScript, and JavaScript.",
-      "Working on 50/50 frontend and backend tasks, with expertise in Sequalize ORM and large-scale ClickHouse databases.",
-      "Implementing tracking systems utilizing MixPanel, Redis, and other performance monitoring tools.",
-      "Collaborating with cross-functional teams to deliver high-performance advertising technology solutions.",
-      "Managing complex data workflows and optimizing database operations for advertising analytics.",
-      "Contributing to system architecture decisions and implementing scalable backend solutions.",
+      "Designed and deployed cloud-native microservices with Node.js and React, leveraging AWS serverless infrastructure for scalable workflows.",
+      "Built cross-platform UIs with React and React Native — reusable components, responsive layouts, and optimized rendering.",
+      "Built and integrated REST and GraphQL APIs; developed backend services with .NET Core and C#, integrating MongoDB and SQL Server.",
+      "Managed SQL Server and MongoDB, integrating Redis for high-speed caching; participated in Agile sprints and mentored junior developers.",
+    ],
+  },
+  {
+    title: "Full Stack Developer",
+    company_name: "Living Pixels Studio",
+    icon: starbucks,
+    iconBg: "#383E56",
+    date: "Jan 2025 - Jan 2026",
+    points: [
+      "Architected a centralized Node.js platform integrating multiple internal microservices into a single cohesive system.",
+      "Built high-performance web and mobile apps with Vue.js and React Native; reusable UI libraries and analytics-driven UX improvements.",
+      "Designed and optimized database schemas; implemented caching, load balancing, and query tuning for high-volume traffic.",
+      "Enforced JWT/OAuth and CSRF/XSS security practices; deployed via Docker/Kubernetes on AWS with automated CI/CD pipelines.",
     ],
   },
 ];
-
 const testimonials = [
   {
     testimonial:
